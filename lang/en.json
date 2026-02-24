@@ -1,0 +1,15 @@
+{
+    "menu.home": "Home",
+    "menu.products": "Products",
+    "menu.blog": "Blog",
+    "menu.contact": "Contacts",
+    "menu.pages": "Pages",
+    "menu.about": "About Us",
+    "menu.login": "Login",
+    "menu.logout": "Logout",
+    "menu.language": "Language",
+    "menu.cart": "Shopping Cart",
+    "menu.checkout": "Check Out",
+    "menu.blog_detail": "Blog Details"
+
+}

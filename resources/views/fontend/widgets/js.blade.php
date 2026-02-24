@@ -1,0 +1,10 @@
+<!-- Js Plugins -->
+    <script src="{{ asset('fontend/js/bootstrap.min.js') }}"></script>
+    <script src="{{ asset('fontend/js/jquery.nice-select.min.js') }}"></script>
+    <script src="{{ asset('fontend/js/jquery.nicescroll.min.js') }}"></script>
+    <script src="{{ asset('fontend/js/jquery.magnific-popup.min.js') }}"></script>
+    <script src="{{ asset('fontend/js/jquery.countdown.min.js') }}"></script>
+    <script src="{{ asset('fontend/js/jquery.slicknav.js') }}"></script>
+    <script src="{{ asset('fontend/js/mixitup.min.js') }}"></script>
+    <script src="{{ asset('fontend/js/owl.carousel.min.js') }}"></script>
+    <script src="{{ asset('fontend/js/main.js') }}"></script>

@@ -1,0 +1,14 @@
+{
+    "menu.home": "Trang Chủ",
+    "menu.products": "Sản Phẩm",
+    "menu.blog": "Blog",
+    "menu.contact": "Liên Hệ",
+    "menu.pages": "Trang",
+    "menu.about": "Về Chúng Tôi",
+    "menu.login": "Đăng Nhập",
+    "menu.logout": "Đăng Xuất",
+    "menu.language": "Ngôn Ngữ",
+    "menu.cart": "Giỏ Hàng",
+    "menu.checkout": "Thanh Toán",
+    "menu.blog_detail": "Chi Tiết Blog"
+}
