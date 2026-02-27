@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\backend\ProductTest1Controller;
 use App\Http\Controllers\fontend\AuthController;
 use App\Http\Controllers\fontend\CartController;
 use App\Http\Controllers\fontend\HomeController;
@@ -66,3 +67,4 @@ Route::get('/testgetpost', [TestApiController::class, 'index'])->name('testapi.i
 Route::get('/testcreatepost', [TestApiController::class, 'store'])->name('testapi.store');
 //route động
 Route::get('/{alias}/{id}', [ProductController::class, 'detail'])->name('products.detail');
+Route::apiResource('productTest1', ProductTest1Controller::class);

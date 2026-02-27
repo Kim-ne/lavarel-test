@@ -191,7 +191,7 @@
                         <div class="row">
                             <div class="col-lg-6 col-md-6 col-sm-6">
                                 <div class="shop__product__option__left">
-                                    <p>Showing 1–12 of {{ $collection->total() }} results</p>
+                                    <p>Showing 1–12 of {{ $productList->total() }} results</p>
                                 </div>
                             </div>
                             <div class="col-lg-6 col-md-6 col-sm-6">
@@ -207,7 +207,7 @@
                         </div>
                     </div>
                     <div class="row">
-                        @foreach ($collection as $item)
+                        @foreach ($productList as $item)
 
                                 @include('fontend.products.partial.items',['item'=>$item])
 
@@ -223,7 +223,7 @@
                                 <a href="#">3</a>
                                 <span>...</span>
                                 <a href="#">21</a> --}}
-                                {{ $collection->links() }}
+                                {{ $productList->links() }}
                             {{-- </div> --}}
                         </div>
                     </div>

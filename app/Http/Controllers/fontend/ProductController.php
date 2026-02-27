@@ -3,22 +3,24 @@
 namespace App\Http\Controllers\fontend;
 
 use App\Http\Controllers\Controller;
+use App\Http\Services\ProductServiceInterface;
 use App\Models\Product;
 use Illuminate\Http\Request;
 
 
 class ProductController extends Controller
 {
-     function index(request $request){
-        $list = Product::orderBy('price','desc')
-                ->where('status',1)
-                ->paginate(10);//lấy danh sách nhưng có phân trang
-                // ->doesnthave // tìm không có dữ liệu category
-                // ->whereHas() // tìm có dữ liệu category
-                // ->first();
-                // dd($list);
+    public function __construct(
+        protected ProductServiceInterface $productService
+    )
+    {}
 
-        return view('fontend.products.index',['collection'=>$list]);
+     function index(){
+         $productList = $this->productService->getProductList();
+         
+        return view('fontend.products.index', [
+            'productList' => $productList,
+        ]);
     }
     function detail(Request $request  ,$alias,$id){
         $item = Product::where(['status'=>1,'alias'=>$alias,'id'=>$id])->first();

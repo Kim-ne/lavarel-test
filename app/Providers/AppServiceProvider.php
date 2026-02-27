@@ -2,6 +2,8 @@
 
 namespace App\Providers;
 
+use App\Http\Services\ProductService;
+use App\Http\Services\ProductServiceInterface;
 use Illuminate\Pagination\Paginator;
 use Illuminate\Support\ServiceProvider;
 
@@ -12,7 +14,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
-        //
+        $this->app->bind(ProductServiceInterface::class, ProductService::class);
     }
 
     /**
